@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.env
+
+# MacOS
+.DS_Store
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific caches and data
+/data/
+/static/audio/
+/static/video/
+*.wav
+*.mp4
+*.jpg
+*.jpeg
+*.png
+
+# Weights and models (prevent large file uploads if saved locally)
+*.pt
+*.pth
+*.safetensors
+
+# Logs
+logs/
+*.log

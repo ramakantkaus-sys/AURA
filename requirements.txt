@@ -1,0 +1,43 @@
+# Core Backend & Server
+fastapi==0.115.11
+uvicorn==0.34.0
+websockets==15.0
+pydantic==2.10.6
+python-dotenv==1.0.1
+anthropic==0.49.0
+
+# Mathematical & Array Operations
+numpy<2.0.0
+pandas==2.2.3
+
+# Deep Learning Frameworks
+# Note: For CUDA 12.1 support, install PyTorch packages via:
+# pip install torch==2.2.2+cu121 torchvision==0.17.2+cu121 torchaudio==2.2.2+cu121 --index-url https://download.pytorch.org/whl/cu121
+torch==2.2.2
+torchvision==0.17.2
+torchaudio==2.2.2
+tensorflow==2.18.0
+
+# Text Models (Phase 1)
+transformers==4.39.0
+safetensors==0.5.3
+
+# Audio Models & Processing (Phase 2)
+librosa==0.10.2.post1
+sounddevice==0.5.1
+soundfile==0.13.1
+audeering-opensmile==2.5.0
+huggingface-hub==0.36.2
+
+# Video & Facial Expressions (Phase 3)
+fer==22.5.1
+opencv-contrib-python==4.11.0.86
+Pillow==10.2.0
+
+# Dependencies installed as side effects of FER/DeepFace/etc.
+matplotlib==3.10.1
+requests==2.32.3
+tqdm==4.67.1
+moviepy==1.0.3
+imageio==2.37.0
+scipy==1.15.2
